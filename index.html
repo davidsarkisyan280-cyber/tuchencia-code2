@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f6fa">
+    <meta name="description" content="Tuchencia Code — онлайн-редактор HTML, CSS и JavaScript">
+    <title>Tuchencia Code</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+    <div class="brand">
+        <div class="logo">&lt;/&gt;</div>
+        <div>
+            <h1>Tuchencia Code</h1>
+            <span>Online Code Editor</span>
+        </div>
+    </div>
+    <div class="top-actions">
+        <button id="themeBtn">🌙</button>
+        <button id="saveBtn">Сохранить</button>
+        <button id="downloadBtn">↓ Скачать HTML</button>
+    </div>
+</header>
+
+<main>
+    <section class="project-bar">
+        <div>
+            <span>Проект /</span>
+            <input id="projectName" value="Мой первый проект" maxlength="60">
+        </div>
+        <div id="status">Готов к работе</div>
+    </section>
+
+    <section class="workspace">
+        <div class="editor-panel">
+            <div class="panel-heading">
+                <div class="tabs">
+                    <button class="tab active" data-editor="html">HTML</button>
+                    <button class="tab" data-editor="css">CSS</button>
+                    <button class="tab" data-editor="js">JavaScript</button>
+                </div>
+                <button id="clearBtn">Очистить</button>
+            </div>
+            <div class="editor-wrap">
+                <div class="line-numbers" id="lineNumbers">1</div>
+                <textarea id="htmlEditor" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="HTML редактор"></textarea>
+                <textarea id="cssEditor" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="CSS редактор" hidden></textarea>
+                <textarea id="jsEditor" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="JavaScript редактор" hidden></textarea>
+            </div>
+            <div class="editor-footer">
+                <span id="languageLabel">HTML</span>
+                <span>UTF-8</span>
+                <span id="lineCount">1 строка</span>
+            </div>
+        </div>
+
+        <div class="preview-panel">
+            <div class="preview-heading">
+                <strong>● Предпросмотр</strong>
+                <button id="runBtn">▶ Запустить</button>
+            </div>
+            <iframe id="preview" title="Предпросмотр" sandbox="allow-scripts allow-forms allow-modals allow-popups"></iframe>
+        </div>
+    </section>
+
+    <section class="welcome">
+        <div>
+            <h2>Создавай сайты вместе с Tuchencia Code</h2>
+            <p>Пиши HTML, оформляй CSS и добавляй JavaScript. Результат появится в окне предпросмотра.</p>
+        </div>
+        <div class="welcome-icon">&lt;/&gt;</div>
+    </section>
+</main>
+
+<footer>
+    <span>© 2026 Tuchencia Code</span>
+    <span>Made for creators</span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
